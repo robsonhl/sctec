@@ -6,7 +6,8 @@ export async function lerDb() {
     const json = JSON.parse(arquivo);
     return json;
 }
-export async function salvarNoDb(data){
+
+export async function salvarNoDb(data: Response){
    
 fs.writeFile('./dist/db.json', JSON.stringify(data, null, 2), err => {
   if (err) {
@@ -14,6 +15,7 @@ fs.writeFile('./dist/db.json', JSON.stringify(data, null, 2), err => {
   } else {
     // file written successfully
   }
+})
 
 
 }
